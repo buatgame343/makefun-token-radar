@@ -35,3 +35,10 @@ and `out/dossier.json` via the kit's `vendor/makefun-board.ts`, byte for byte.
 
 A protocol *records* no token in the snapshot; that is not proof it has none, and
 implied value is this board's claim, not a prediction that a token will launch.
+
+![make.fun](https://make.fun/badge/token-radar-01.svg)
+![rank](https://make.fun/badge/token-radar-01/buatgame343/makefun-token-radar/rank.svg)
+![reward](https://make.fun/badge/token-radar-01/buatgame343/makefun-token-radar/reward.svg)
+
+
+
