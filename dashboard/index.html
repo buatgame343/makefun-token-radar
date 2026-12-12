@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Token Launch Radar — pre-token protocols ranked by implied value</title>
+<link rel="stylesheet" href="app.css"></head>
+<body>
+<header>
+  <div class="brand"><span class="dot"></span><div>
+    <h1>Token Launch Radar</h1>
+    <p id="sub">Protocols that record no token yet, ranked by implied launch value.</p>
+  </div></div>
+  <div class="stats" id="stats"></div>
+</header>
+<section class="model">
+  <strong>How implied value is derived</strong>
+  <span>TVL &times; peer mcap/TVL multiple (same category, token already trading),
+  adjusted for 7-day growth, years running with no token recorded, and chain breadth.
+  A protocol <em>records</em> no token in the snapshot — that is not proof it has none,
+  and implied value is this board's claim, not a prediction of a launch.</span>
+</section>
+<nav class="controls">
+  <input id="q" type="search" placeholder="Search protocol, category or chain…">
+  <select id="cat"><option value="">All categories</option></select>
+  <select id="chain"><option value="">All chains</option></select>
+  <label class="chk"><input type="checkbox" id="watchOnly"> Watchlist only (above floor)</label>
+  <label class="chk"><input type="checkbox" id="earlyOnly"> Early finds (below floor)</label>
+  <select id="sort">
+    <option value="rank">Sort: implied value</option>
+    <option value="tvl">Sort: TVL</option>
+    <option value="chg">Sort: 7-day growth</option>
+    <option value="age">Sort: longest pre-token</option>
+  </select>
+</nav>
+<main>
+  <div class="tablewrap"><table>
+    <thead><tr><th>#</th><th>Protocol</th><th>Category</th><th>Chains</th>
+    <th class="num">TVL</th><th class="num">7d</th><th class="num">Implied value</th><th></th></tr></thead>
+    <tbody id="rows"></tbody>
+  </table><p id="empty" hidden>No protocol matches that filter. Loosen it and the radar fills again.</p></div>
+  <aside id="detail"><p class="hint">Pick a protocol to see why it ranks here and exactly how to farm it — capital, time and exit rule included.</p></aside>
+</main>
+<footer>Snapshot: DefiLlama protocol record, sealed for this board. Token-trading protocols set the peer multiples; they are not ranked. Farming carries smart-contract and opportunity-cost risk — never deposit money you cannot leave locked for months.</footer>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body></html>
